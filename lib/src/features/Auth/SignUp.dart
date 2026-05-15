@@ -2,15 +2,15 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:quizz_app/Auth/SignIn.dart';
-import 'package:quizz_app/Home/HomeScreen.dart';
+import 'package:quizz_app/src/features/Auth/SignIn.dart';
+import 'package:quizz_app/src/features/Home/HomeScreen.dart';
 import 'package:toastification/toastification.dart';
 import '../Cubit/AuthCubit.dart';
 import '../Cubit/AuthState.dart';
-import '../Widgets/AppButon.dart';
-import '../Widgets/CustomAppBar.dart';
-import '../Widgets/TextField.dart';
-import '../service/GoogleUserService.dart';
+import '../../core/Widgets/AppButon.dart';
+import '../../core/Widgets/CustomAppBar.dart';
+import '../../core/Widgets/TextField.dart';
+import '../../core/service/GoogleUserService.dart';
 
 class SignUp extends StatefulWidget {
   const SignUp({super.key});

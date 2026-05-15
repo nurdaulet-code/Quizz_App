@@ -2,12 +2,12 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:quizz_app/Home/HomeScreen.dart';
+import 'package:quizz_app/src/features/Home/HomeScreen.dart';
 import 'package:quizz_app/firebase_options.dart';
 import 'package:toastification/toastification.dart';
 
-import 'Auth/SignUp.dart';
-import 'Cubit/AuthCubit.dart';
+import 'src/features/Auth/SignUp.dart';
+import 'src/features/Cubit/AuthCubit.dart';
 
 void main() async{
   WidgetsFlutterBinding.ensureInitialized();

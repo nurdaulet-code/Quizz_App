@@ -2,11 +2,11 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:quizz_app/Home/QuizzPage.dart';
-import 'package:quizz_app/Widgets/AppButon.dart';
-import 'package:quizz_app/Widgets/HomeCardWidget.dart';
+import 'package:quizz_app/src/features/Home/QuizzPage.dart';
+import 'package:quizz_app/src/core/Widgets/AppButon.dart';
+import 'package:quizz_app/src/core/Widgets/HomeCardWidget.dart';
 
-import '../Widgets/TopicCardWidget.dart';
+import '../../core/Widgets/TopicCardWidget.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:quizz_app/Home/QuizzPage.dart';
+import 'package:quizz_app/src/features/Home/QuizzPage.dart';
 
 class ProgressCard extends StatelessWidget {
   const ProgressCard({super.key});

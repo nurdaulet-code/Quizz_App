@@ -41,30 +41,30 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyAQ7HGzcgmuRYgkVUcv5CBiSy3RpJGW8UA',
-    appId: '1:884443738158:android:3be2c35fd9242fdfa12fbf',
-    messagingSenderId: '884443738158',
-    projectId: 'quizz-app-a3e84',
-    storageBucket: 'quizz-app-a3e84.firebasestorage.app',
+    apiKey: 'AIzaSyAT4wBi3j_23cuBOIuNtpxef7_HvGEvdYA',
+    appId: '1:436515780736:android:25f188e156f41f126ece65',
+    messagingSenderId: '436515780736',
+    projectId: 'quizz-app-719ff',
+    storageBucket: 'quizz-app-719ff.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBhbYU9iy86eNDucYGlkXULqejm0q0OFIQ',
-    appId: '1:884443738158:ios:8a58a3ad7b2634cda12fbf',
-    messagingSenderId: '884443738158',
-    projectId: 'quizz-app-a3e84',
-    storageBucket: 'quizz-app-a3e84.firebasestorage.app',
+    apiKey: 'AIzaSyA_RP5DA7c11ngee1uJEQd2cqFMAvQTR7o',
+    appId: '1:436515780736:ios:b8a22dd9fd7307c16ece65',
+    messagingSenderId: '436515780736',
+    projectId: 'quizz-app-719ff',
+    storageBucket: 'quizz-app-719ff.firebasestorage.app',
     iosBundleId: 'com.oybek.quizzApp',
   );
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyAPQZcZgn3GJkaK5RHKsndy4_30glXMCzk',
-    appId: '1:884443738158:web:55f6ae4fa0dd7a63a12fbf',
-    messagingSenderId: '884443738158',
-    projectId: 'quizz-app-a3e84',
-    authDomain: 'quizz-app-a3e84.firebaseapp.com',
-    storageBucket: 'quizz-app-a3e84.firebasestorage.app',
-    measurementId: 'G-42XSCDSWER',
+    apiKey: 'AIzaSyDMMfX9lWVb32Mp-Ik0mTXX4xeWF3VBnCI',
+    appId: '1:436515780736:web:09f9670e350e049c6ece65',
+    messagingSenderId: '436515780736',
+    projectId: 'quizz-app-719ff',
+    authDomain: 'quizz-app-719ff.firebaseapp.com',
+    storageBucket: 'quizz-app-719ff.firebasestorage.app',
+    measurementId: 'G-0STZQ1V7TZ',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
